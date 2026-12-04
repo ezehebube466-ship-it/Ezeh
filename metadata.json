@@ -1,0 +1,8 @@
+{
+  "name": "SilverReel",
+  "description": "Stream real classic cartoon series by season, animated shorts, and full-length feature films, plus browse live Season 1 and Season 2 episode guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
